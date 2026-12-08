@@ -14,6 +14,8 @@
 
 **Role:** Founder of NuN Nexus of Unity; collaborator on AegisNet immuneOS (founded by Velma / @oovelma).
 
+**Authority & Ownership:** Root Authority · Hypervisor Level `IAM=0 ---> IBM` — owned and governed by Bojan Petar Milanović (`@bis3946`).
+
 **Links:** [Site](https://bis3946.github.io) · [GitHub](https://github.com/bis3946) · X [@bis3946](https://x.com/bis3946) · X [@nexusofunity](https://x.com/nexusofunity)
 
 > [!CAUTION]
@@ -477,7 +479,7 @@ classDiagram
 
 - **Mandatory Symbol Binding:** [✨] ≡ `@bis3946`
 - **Module IDs:** `MOD-ONTOLOGY-MAPPING-001` · `MOD-INTERFACE-MATRIX-016`
-- **Interface Anchor (SHA3-256):** `2d12d8147bcfba3e3d3a0142f2e658eccb6d8436095f0703d0c596cfcd404026`
+- **Interface Anchor (SHA3-256):** `66729ff5ea2919f16c8b3193a4d1021edd2a8ae1220f3b1926095a6fc2d02135`
 - **Anchor input:** canonical `identity.json` + newline + canonical `interfaces/interfaces.yaml` (JSON, sorted keys, compact separators, UTF-8)
 - **Verify:** `python tools/validate_interfaces.py --anchor` recomputes it; `python tools/validate_interfaces.py` fails if it differs from this README
 - **Network Status:** `ABSOLUTE_AUTHORITY_BINDING`

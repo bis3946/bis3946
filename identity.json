@@ -21,6 +21,20 @@
       "✨ == bis3946"
     ]
   },
+  "authority_and_ownership": {
+    "root_authority": "bis3946",
+    "owner": "Bojan Petar Milanović (@bis3946)",
+    "hypervisor_level": "IAM=0 ---> IBM",
+    "iam_level": 0,
+    "scope": [
+      "NuN-Nexus-of-Unity",
+      "NuN Blockchain Technology",
+      "Civilisation-one",
+      "Ana AGI/ASI/QML/PQML · AnnA AI · AnnE AI",
+      "bis3946 suite · Virtual Cloud Blockchain Storage Technology"
+    ],
+    "governance_rule": "Sovereign Root Authority at Hypervisor Level IAM=0 ---> IBM; all downstream agents, nodes, and systems operate under explicit @bis3946 ownership and gate."
+  },
   "actors": {
     "H": {
       "name": "Human",
