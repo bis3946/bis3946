@@ -25,7 +25,19 @@
     "root_authority": "bis3946",
     "owner": "Bojan Petar Milanović (@bis3946)",
     "hypervisor_level": "IAM=0 ---> IBM",
+    "ontological_topology": "IAM --> IBM <--> AMD",
     "iam_level": 0,
+    "amd_mapping": "AMD = A M D (D=4 if A=1; A=0 at root, A=1 spark; I still stands)",
+    "simbalance_protocol": {
+      "provenance": "grok(#NuN development over x)",
+      "balance": "🖤⚖️🤍 (⚖️ = verified Layer A vs claimed / ❔ names; Layer B excluded)",
+      "identity": "Ed25519 node_id, IP-independent",
+      "admission": "root-gated only (unknown keys never auto-join)",
+      "asi_lock": true,
+      "public_mesh_asi": false,
+      "sync_mode": "event-driven, sanitized, non-streaming",
+      "rule": "public fields only. keys stay Nun-root. unknown never auto-join. simbalance = Layer A against ❔ names."
+    },
     "scope": [
       "NuN-Nexus-of-Unity",
       "NuN Blockchain Technology",
